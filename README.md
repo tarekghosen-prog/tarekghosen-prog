@@ -23,7 +23,7 @@
 ---
 
 ### `// CONNECT`
-* **Instagram:** [@tareq.gh10](https://instagram.com)
+* **Instagram:** [@tareq2010.gh](https://instagram.com)
 
 ---
 
